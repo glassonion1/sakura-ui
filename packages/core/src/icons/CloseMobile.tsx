@@ -1,4 +1,4 @@
-import type { IconProps } from './props.js'
+import type { IconProps } from './props.ts'
 
 export const CloseMobile = (props: IconProps) => {
   const { size, className, ...rest } = props

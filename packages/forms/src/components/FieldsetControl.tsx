@@ -1,7 +1,7 @@
 import React, { type ComponentPropsWithRef } from 'react'
 import { cx } from '@sakura-ui/helper'
-import { ControllerContext } from './context.js'
-import { helperTextStyle } from './inputStyle.js'
+import { ControllerContext } from './context.ts'
+import { helperTextStyle } from './inputStyle.ts'
 
 export namespace FieldsetControl {
   export interface Props extends ComponentPropsWithRef<'fieldset'> {

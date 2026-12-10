@@ -13,13 +13,13 @@ import {
   headingStyle,
   headingTextStyle,
   iconStyle
-} from './notificationBannerStyle.js'
+} from './notificationBannerStyle.ts'
 
 export type {
   NotificationBannerHeadingLevel,
   NotificationBannerStyle,
   NotificationBannerType
-} from './notificationBannerStyle.js'
+} from './notificationBannerStyle.ts'
 
 type BannerIconProps = React.ComponentProps<'svg'> & { label: string }
 

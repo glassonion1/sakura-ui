@@ -1,2 +1,2 @@
-export { CheckboxGroup } from './CheckboxGroup.js'
-export { RadioGroup } from './RadioGroup.js'
+export { CheckboxGroup } from './CheckboxGroup.tsx'
+export { RadioGroup } from './RadioGroup.tsx'

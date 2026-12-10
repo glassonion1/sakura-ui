@@ -1,6 +1,6 @@
 import React from 'react'
 import { cx, Style } from '@sakura-ui/helper'
-import { Icon } from './Icon.js'
+import { Icon } from './Icon.tsx'
 
 export const PopoverMenu = React.forwardRef<
   HTMLUListElement,

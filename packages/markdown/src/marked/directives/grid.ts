@@ -1,5 +1,5 @@
-import { classNames, cleanUrl } from '../html.js'
-import type { DirectiveRenderer } from './context.js'
+import { classNames, cleanUrl } from '../html.ts'
+import type { DirectiveRenderer } from './context.ts'
 
 /**
  * Beyond six the columns are too narrow to read, so 7 through 11 stop there.

@@ -1,7 +1,7 @@
 import React from 'react'
 import { cx } from '@sakura-ui/helper'
-import { Card, CardFooter, CardHeader, type CardHeaderAs } from './Card.js'
-import { Icon } from './Icon.js'
+import { Card, CardFooter, CardHeader, type CardHeaderAs } from './Card.tsx'
+import { Icon } from './Icon.tsx'
 
 export namespace LinkCard {
   export interface Props<T extends React.ElementType> extends Card.Props<T> {}

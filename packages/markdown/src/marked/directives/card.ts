@@ -1,6 +1,6 @@
 import { styles } from '@sakura-ui/core'
-import { classNames, cleanUrl } from '../html.js'
-import type { DirectiveRenderer } from './context.js'
+import { classNames, cleanUrl } from '../html.ts'
+import type { DirectiveRenderer } from './context.ts'
 
 const cardImgClass = classNames(styles.cardImgStyle, 'w-full aspect-[352/226]')
 

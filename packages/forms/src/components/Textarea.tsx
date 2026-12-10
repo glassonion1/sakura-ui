@@ -1,6 +1,6 @@
 import React, { type ComponentPropsWithRef } from 'react'
 import { cx, Style } from '@sakura-ui/helper'
-import { ControllerContext } from './context.js'
+import { ControllerContext } from './context.ts'
 
 export namespace Textarea {
   export interface Props extends ComponentPropsWithRef<'textarea'> {}

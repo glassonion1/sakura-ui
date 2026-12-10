@@ -35,10 +35,7 @@
         "useHookAtTopLevel": "error",
         "useImportExtensions": {
           "level": "error",
-          "fix": "unsafe",
-          "options": {
-            "forceJsExtensions": true
-          }
+          "fix": "unsafe"
         }
       },
       "security": {

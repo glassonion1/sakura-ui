@@ -1,6 +1,6 @@
 import { Link, Ul } from '@sakura-ui/core'
 import React from 'react'
-import { type HeadingItem, render, type RenderResult } from '../render.js'
+import { type HeadingItem, render, type RenderResult } from '../render.ts'
 
 /**
  * What the server, and the first render in the browser, have to show. The

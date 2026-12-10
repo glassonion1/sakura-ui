@@ -14,7 +14,6 @@ export default defineConfig({
       '@sakura-ui/helper': path.resolve(__dirname, '../packages/helper/src'),
       '@sakura-ui/tailwind-theme-plugin': path.resolve(__dirname, '../packages/tailwind-theme-plugin/src'),
       '@sakura-ui/markdown': path.resolve(__dirname, '../packages/markdown/src'),
-      '@/icons': path.resolve(__dirname, '../packages/core/src/icons'),
     },
   },
 })

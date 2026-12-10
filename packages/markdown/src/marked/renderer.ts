@@ -1,13 +1,13 @@
-import { ANCHOR } from './attributes.js'
-import { attrsToHtml } from './html.js'
-import { CONTAINER, TEXT } from './registry.js'
-import type { DirectiveToken } from './tokenizer.js'
+import { ANCHOR } from './attributes.ts'
+import { attrsToHtml } from './html.ts'
+import { CONTAINER, TEXT } from './registry.ts'
+import type { DirectiveToken } from './tokenizer.ts'
 import {
   type DirectiveContext,
   findRenderer,
   type Parser,
   type RendererOptions
-} from './directives/index.js'
+} from './directives/index.ts'
 
 /**
  * Builds the context, then hands the token to the renderer that knows its name.
@@ -47,4 +47,4 @@ export function directiveRenderer(
   return render ? render(context) : context.body() + nl
 }
 
-export type { RendererOptions } from './directives/index.js'
+export type { RendererOptions } from './directives/index.ts'

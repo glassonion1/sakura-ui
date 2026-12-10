@@ -7,6 +7,6 @@ export {
   Textarea,
   LabelControl,
   FieldsetControl
-} from './components/index.js'
+} from './components/index.ts'
 
-export { CheckboxGroup, RadioGroup } from './components/controlled/index.js'
+export { CheckboxGroup, RadioGroup } from './components/controlled/index.ts'

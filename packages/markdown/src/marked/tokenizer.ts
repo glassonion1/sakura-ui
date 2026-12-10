@@ -1,6 +1,6 @@
 import type { Token, Tokens } from 'marked'
-import { type Attrs, readTail } from './attributes.js'
-import { CONTAINER, type DirectiveKind, isKnown, LEAF, TEXT } from './registry.js'
+import { type Attrs, readTail } from './attributes.ts'
+import { CONTAINER, type DirectiveKind, isKnown, LEAF, TEXT } from './registry.ts'
 
 export interface DirectiveToken extends Tokens.Generic {
   type: 'directive'

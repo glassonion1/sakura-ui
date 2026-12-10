@@ -1,6 +1,6 @@
 import { styles } from '@sakura-ui/core'
-import { classNames } from '../html.js'
-import type { DirectiveRenderer } from './context.js'
+import { classNames } from '../html.ts'
+import type { DirectiveRenderer } from './context.ts'
 
 /**
  * A description list, which is what a run of questions and answers is. The Q

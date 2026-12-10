@@ -13,19 +13,19 @@ export {
   base as buttonBaseStyle,
   getVariantStyle as getButtonVariantStyle,
   getSizeStyle as getButtonSizeStyle
-} from './buttonStyle.js'
+} from './buttonStyle.ts'
 export {
   cardStyle,
   cardImgStyle,
   cardHeaderStyle,
   cardBodyStyle,
   cardFooterPositionStyle
-} from './Card.js'
-export { codeStyle } from './Code.js'
-export { faqStyle, faqMarkerStyle, questionStyle, answerStyle } from './Faq.js'
-export { headingStyle } from './Heading.js'
-export { iconStyle, iconSizeStyle } from './Icon.js'
-export { linkStyle } from './Link.js'
+} from './Card.tsx'
+export { codeStyle } from './Code.tsx'
+export { faqStyle, faqMarkerStyle, questionStyle, answerStyle } from './Faq.tsx'
+export { headingStyle } from './Heading.tsx'
+export { iconStyle, iconSizeStyle } from './Icon.tsx'
+export { linkStyle } from './Link.tsx'
 export {
   linkCardPositionStyle,
   linkCardHoverStyle,
@@ -35,8 +35,8 @@ export {
   linkCardFooterStyle,
   linkCardArrowStyle,
   linkCardArrowHoverStyle
-} from './LinkCard.js'
-export { ulStyle, olStyle } from './List.js'
+} from './LinkCard.tsx'
+export { ulStyle, olStyle } from './List.tsx'
 export {
   base as notificationBannerBaseStyle,
   bodyStyle as notificationBannerBodyStyle,
@@ -47,7 +47,7 @@ export {
   getNotificationBannerBorderStyle,
   getNotificationBannerChipStyle,
   getNotificationBannerIconStyle
-} from './notificationBannerStyle.js'
-export { overflowContainerStyle } from './OverflowContainer.js'
-export { preStyle } from './Pre.js'
-export { tableBorderStyle, captionStyle, thStyle, tdStyle } from './Table.js'
+} from './notificationBannerStyle.ts'
+export { overflowContainerStyle } from './OverflowContainer.tsx'
+export { preStyle } from './Pre.tsx'
+export { tableBorderStyle, captionStyle, thStyle, tdStyle } from './Table.tsx'
