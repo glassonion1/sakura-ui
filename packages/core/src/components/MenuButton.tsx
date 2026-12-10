@@ -1,6 +1,6 @@
 import React from 'react'
 import { cx, mod, focusableSelector, Style } from '@sakura-ui/helper'
-import { Menu, MenuMobile, Close, CloseMobile } from '@/icons'
+import { Menu, MenuMobile, Close, CloseMobile } from '../icons/index.js'
 
 export namespace MenuButton {
   export interface Props extends React.ComponentPropsWithRef<'button'> {}

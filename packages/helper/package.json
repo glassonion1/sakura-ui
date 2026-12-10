@@ -33,7 +33,7 @@
     "prebuild": "rimraf dist",
     "build": "run-p build:*",
     "build:scripts": "vite build",
-    "build:types": "tsc && tsc-alias",
+    "build:types": "tsc",
     "test": "vitest run",
     "test:watch": "vitest"
   },
