@@ -123,7 +123,7 @@ const Home = () => {
         </div>
       </header>
       <main className={containerStyle}>
-        <div className="text-sumi-900 text-base p-8 flex flex-col gap-16 [&>div>h2]:mb-6">
+        <div className="text-sumi-900 text-base p-8 flex flex-col gap-16 [&>div>h2:first-child]:mb-6">
           <ul className="flex gap-8">
             <li>
               <Link href="./forms">Form examples</Link>
