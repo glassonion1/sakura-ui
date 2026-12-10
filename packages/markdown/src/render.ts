@@ -1,9 +1,9 @@
 import { Marked } from 'marked'
-import { decorate, type HeadingItem } from './decorate'
-import { directiveExtension } from './marked'
-import { sanitize } from './sanitize'
+import { decorate, type HeadingItem } from './decorate.ts'
+import { directiveExtension } from './marked/index.ts'
+import { sanitize } from './sanitize.ts'
 
-export type { HeadingItem } from './decorate'
+export type { HeadingItem } from './decorate.ts'
 
 export type RenderOptions = {
   /** Moves every heading down by this many levels, as rehype-shift-heading did. */

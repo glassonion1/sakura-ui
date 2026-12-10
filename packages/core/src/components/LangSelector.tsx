@@ -1,7 +1,7 @@
 import React from 'react'
 import { cx, mod, focusableSelector, Style } from '@sakura-ui/helper'
-import { Language, LanguageMobile, KeyboadArrowDown } from '@/icons'
-import { PopoverMenu, PopoverMenuItem } from './PopoverMenu'
+import { Language, LanguageMobile, KeyboadArrowDown } from '../icons/index.ts'
+import { PopoverMenu, PopoverMenuItem } from './PopoverMenu.tsx'
 
 export namespace LangSelector {
   interface Lang {

@@ -1,6 +1,6 @@
 {
   "name": "@sakura-ui/helper",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "author": "glassonion1",
   "homepage": "https://github.com/glassonion1/sakura-ui",
   "repository": {
@@ -33,7 +33,7 @@
     "prebuild": "rimraf dist",
     "build": "run-p build:*",
     "build:scripts": "vite build",
-    "build:types": "tsc && tsc-alias",
+    "build:types": "tsc",
     "test": "vitest run",
     "test:watch": "vitest"
   },

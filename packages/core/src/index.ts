@@ -38,14 +38,14 @@ export {
   NavigationItem,
   PopoverMenu,
   PopoverMenuItem
-} from './components'
+} from './components/index.ts'
 
-export type { CardHeaderAs } from './components'
+export type { CardHeaderAs } from './components/index.ts'
 
 export type {
   NotificationBannerHeadingLevel,
   NotificationBannerStyle,
   NotificationBannerType
-} from './components'
+} from './components/index.ts'
 
-export { styles } from './components'
+export { styles } from './components/index.ts'

@@ -11,7 +11,10 @@
     "enabled": false
   },
   "javascript": {
-    "jsxRuntime": "reactClassic"
+    "jsxRuntime": "reactClassic",
+    "formatter": {
+      "quoteStyle": "single"
+    }
   },
   "css": {
     "parser": {
@@ -29,7 +32,11 @@
         "noUndeclaredVariables": "error",
         "noUnusedVariables": "error",
         "useExhaustiveDependencies": "error",
-        "useHookAtTopLevel": "error"
+        "useHookAtTopLevel": "error",
+        "useImportExtensions": {
+          "level": "error",
+          "fix": "unsafe"
+        }
       },
       "security": {
         "noDangerouslySetInnerHtml": "off"
@@ -49,5 +56,20 @@
       "!**/coverage/**/*",
       "!**/.cache/**/*"
     ]
-  }
+  },
+  "overrides": [
+    {
+      "includes": [
+        "**/vite.config.ts",
+        "examples/**"
+      ],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "useImportExtensions": "off"
+          }
+        }
+      }
+    }
+  ]
 }

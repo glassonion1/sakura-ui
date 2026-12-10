@@ -1,11 +1,11 @@
-import { GRID_RE } from '../registry'
-import { cardRenderers } from './card'
-import type { DirectiveRenderer } from './context'
-import { faqRenderers } from './faq'
-import { imageRenderers } from './image'
-import { cellRenderers, grid } from './grid'
-import { linkButtonRenderers } from './linkButton'
-import { youtubeRenderers } from './youtube'
+import { GRID_RE } from '../registry.ts'
+import { cardRenderers } from './card.ts'
+import type { DirectiveRenderer } from './context.ts'
+import { faqRenderers } from './faq.ts'
+import { imageRenderers } from './image.ts'
+import { cellRenderers, grid } from './grid.ts'
+import { linkButtonRenderers } from './linkButton.ts'
+import { youtubeRenderers } from './youtube.ts'
 
 const BY_NAME: Record<string, DirectiveRenderer> = {
   ...cardRenderers,
@@ -28,4 +28,4 @@ export type {
   DirectiveRenderer,
   Parser,
   RendererOptions
-} from './context'
+} from './context.ts'

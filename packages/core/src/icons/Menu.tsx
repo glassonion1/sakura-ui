@@ -1,4 +1,4 @@
-import type { IconProps } from './props'
+import type { IconProps } from './props.ts'
 
 export const Menu = (props: IconProps) => {
   const { size, className, ...rest } = props

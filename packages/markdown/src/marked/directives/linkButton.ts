@@ -1,6 +1,6 @@
 import { styles } from '@sakura-ui/core'
-import { classNames, cleanUrl } from '../html'
-import type { DirectiveRenderer } from './context'
+import { classNames, cleanUrl } from '../html.ts'
+import type { DirectiveRenderer } from './context.ts'
 
 const linkButtonClass = classNames(
   styles.buttonBaseStyle,

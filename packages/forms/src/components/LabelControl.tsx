@@ -1,7 +1,7 @@
 import React, { type ComponentPropsWithRef } from 'react'
 import { cx } from '@sakura-ui/helper'
-import { ControllerContext } from './context'
-import { helperTextStyle } from './inputStyle'
+import { ControllerContext } from './context.ts'
+import { helperTextStyle } from './inputStyle.ts'
 
 export namespace LabelControl {
   export interface Props extends ComponentPropsWithRef<'label'> {

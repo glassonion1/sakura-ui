@@ -1,1 +1,1 @@
-export { Markdown, TableOfContents } from './Markdown'
+export { Markdown, TableOfContents } from './Markdown.tsx'

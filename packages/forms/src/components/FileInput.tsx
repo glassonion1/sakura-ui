@@ -1,7 +1,7 @@
 import React, { type ComponentPropsWithRef } from 'react'
 import { cx, Style } from '@sakura-ui/helper'
-import { ControllerContext } from './context'
-import type { InputSize } from './inputStyle'
+import { ControllerContext } from './context.ts'
+import type { InputSize } from './inputStyle.ts'
 
 export namespace FileInput {
   export interface Props extends Omit<ComponentPropsWithRef<'input'>, 'size'> {

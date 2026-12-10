@@ -6,7 +6,7 @@ import {
   base,
   getVariantStyle,
   getSizeStyle
-} from './buttonStyle'
+} from './buttonStyle.ts'
 
 export namespace Button {
   export interface Props<T extends React.ElementType> {

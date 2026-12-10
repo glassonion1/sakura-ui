@@ -1,7 +1,7 @@
 import type { Token } from 'marked'
-import type { Attrs } from '../attributes'
-import type { AttrValue } from '../html'
-import type { DirectiveToken } from '../tokenizer'
+import type { Attrs } from '../attributes.ts'
+import type { AttrValue } from '../html.ts'
+import type { DirectiveToken } from '../tokenizer.ts'
 
 export interface Parser {
   parse: (tokens: Token[]) => string

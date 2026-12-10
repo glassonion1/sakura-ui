@@ -1,8 +1,8 @@
 import React, { type ComponentPropsWithRef } from 'react'
-import { Radio } from '../Radio'
-import { FieldsetControl } from '../FieldsetControl'
-import type { InputItem } from './InputItem'
-import type { InputSize } from '../inputStyle'
+import { Radio } from '../Radio.tsx'
+import { FieldsetControl } from '../FieldsetControl.tsx'
+import type { InputItem } from './InputItem.ts'
+import type { InputSize } from '../inputStyle.ts'
 
 export namespace RadioGroup {
   export interface Props

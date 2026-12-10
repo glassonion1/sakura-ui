@@ -1,8 +1,8 @@
 import React, { type ComponentPropsWithRef } from 'react'
-import { Checkbox } from '../Checkbox'
-import { FieldsetControl } from '../FieldsetControl'
-import type { InputItem } from './InputItem'
-import type { InputSize } from '../inputStyle'
+import { Checkbox } from '../Checkbox.tsx'
+import { FieldsetControl } from '../FieldsetControl.tsx'
+import type { InputItem } from './InputItem.ts'
+import type { InputSize } from '../inputStyle.ts'
 
 export namespace CheckboxGroup {
   export interface Props

@@ -1,6 +1,6 @@
 import React from 'react'
 import { cx, Style } from '@sakura-ui/helper'
-import { Icon } from './Icon'
+import { Icon } from './Icon.tsx'
 
 // Make lines break at each word
 export const linkStyle = `

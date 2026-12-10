@@ -1,6 +1,6 @@
 {
   "name": "@sakura-ui/forms",
-  "version": "0.4.5",
+  "version": "0.4.6",
   "description": "",
   "keywords": [],
   "author": "glassonion1",
@@ -35,7 +35,7 @@
     "prebuild": "rimraf dist",
     "build": "run-p build:*",
     "build:scripts": "vite build",
-    "build:types": "tsc && tsc-alias",
+    "build:types": "tsc",
     "test": "vitest run",
     "test:watch": "vitest"
   },
