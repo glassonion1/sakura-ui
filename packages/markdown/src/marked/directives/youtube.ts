@@ -1,4 +1,4 @@
-import type { DirectiveRenderer } from './context'
+import type { DirectiveRenderer } from './context.js'
 
 /**
  * Fixed rather than taken from the document. What an embedded frame may reach

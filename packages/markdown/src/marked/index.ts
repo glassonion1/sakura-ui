@@ -1,15 +1,15 @@
 import type { MarkedExtension, Tokens } from 'marked'
-import { directiveRenderer, type RendererOptions } from './renderer'
+import { directiveRenderer, type RendererOptions } from './renderer.js'
 import {
   blockStart,
   blockTokenizer,
   type DirectiveToken,
   inlineStart,
   inlineTokenizer
-} from './tokenizer'
+} from './tokenizer.js'
 
-export type { DirectiveToken } from './tokenizer'
-export type { RendererOptions } from './renderer'
+export type { DirectiveToken } from './tokenizer.js'
+export type { RendererOptions } from './renderer.js'
 
 /**
  * The `:::name` syntax, as a marked extension.

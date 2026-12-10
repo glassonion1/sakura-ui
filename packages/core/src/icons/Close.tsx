@@ -1,4 +1,4 @@
-import type { IconProps } from './props'
+import type { IconProps } from './props.js'
 
 export const Close = (props: IconProps) => {
   const { size, className, ...rest } = props

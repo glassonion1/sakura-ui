@@ -1,3 +1,3 @@
-export { Markdown, TableOfContents } from './components'
-export { render } from './render'
-export type { HeadingItem, RenderOptions, RenderResult } from './render'
+export { Markdown, TableOfContents } from './components/index.js'
+export { render } from './render.js'
+export type { HeadingItem, RenderOptions, RenderResult } from './render.js'

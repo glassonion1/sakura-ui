@@ -1,5 +1,5 @@
-import { classNames, cleanUrl } from '../html'
-import type { DirectiveRenderer } from './context'
+import { classNames, cleanUrl } from '../html.js'
+import type { DirectiveRenderer } from './context.js'
 
 /**
  * `width` and `height` are pixels. `max-width` goes with a width so that the

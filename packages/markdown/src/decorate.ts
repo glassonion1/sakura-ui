@@ -1,7 +1,7 @@
 import { styles } from '@sakura-ui/core'
 import { treefy } from '@sakura-ui/helper'
 import Slugger from 'github-slugger'
-import { classNames } from './marked/html'
+import { classNames } from './marked/html.js'
 
 /**
  * Applies the look of the design system to the finished document.
