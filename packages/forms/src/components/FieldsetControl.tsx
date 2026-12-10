@@ -1,6 +1,7 @@
 import React, { type ComponentPropsWithRef } from 'react'
 import { cx } from '@sakura-ui/helper'
 import { ControllerContext } from './context'
+import { helperTextStyle } from './inputStyle'
 
 export namespace FieldsetControl {
   export interface Props extends ComponentPropsWithRef<'fieldset'> {
@@ -42,21 +43,25 @@ export const FieldsetControl = (props: FieldsetControl.Props) => {
   return (
     <ControllerContext.Provider value={context}>
       <fieldset
-        className={cx('flex flex-col items-start gap-2', className)}
+        className={cx(
+          'm-0 p-0 border-0 flex flex-col items-start gap-2',
+          className
+        )}
         {...restProps}
       >
-        <legend>
+        {/* A legend is not a flex item, so the gap does not reach it. */}
+        <legend className="p-0 mb-2">
           <p className={cx('block text-label', isInvalid && 'text-red-800')}>
             {labelText}
             {isRequired && <span className="text-red-800">&nbsp;*</span>}
           </p>
         </legend>
-        <div className={cx('inline-flex', styleDirection)}>{children}</div>
         {helperText && (
-          <p id={context.helperTextId} className="text-sup text-solid-gray-700">
+          <p id={context.helperTextId} className={helperTextStyle}>
             {helperText}
           </p>
         )}
+        <div className={cx('inline-flex', styleDirection)}>{children}</div>
         {isInvalid && (
           <p id={context.errorMessageId} className="text-label text-red-800">
             {errorMessage}
