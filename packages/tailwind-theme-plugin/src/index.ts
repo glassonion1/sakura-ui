@@ -1,8 +1,48 @@
 import plugin from 'tailwindcss/plugin'
 import tokens from '@digital-go-jp/design-tokens'
 
+const rem = (px: number) => `${px / 16}rem`
+
+const block = (top: number, bottom: number) => ({
+  marginTop: rem(top),
+  marginBottom: rem(bottom)
+})
+
+// Spacing between the blocks of a document, after the prose styles of the
+// Digital Agency Design System's example components (.storybook/prose.css).
+const markdownSpacing = {
+  '& > *': block(16, 16),
+  '& > h1': block(0, 32),
+  '& > h2': block(40, 24),
+  '& > h3': block(32, 16),
+  '& > h4': block(24, 16),
+  '& > h5, & > h6': block(16, 0),
+  '& > p, & > :is(blockquote, ol, ul, dl, table, details) p': block(16, 16),
+  '& > ul, & > ol': block(16, 16),
+  '& > :is(blockquote, ol, ul, dl, table, details) :is(ul, ol)': block(8, 8),
+  '& > dl dt': { marginTop: rem(16) },
+  '& > dl dd': block(8, 8),
+  '& > blockquote': block(16, 24),
+  '& > blockquote > :first-child': { marginTop: '0' },
+  '& > blockquote > :last-child': { marginBottom: '0' },
+  '& > hr': block(32, 32),
+  '@media (min-width: 48rem)': {
+    '& > *': { marginBottom: rem(24) },
+    '& > h1': { marginBottom: rem(48) },
+    '& > h2': { marginTop: rem(64) },
+    '& > h3': block(48, 24),
+    '& > h4': { marginTop: rem(40) },
+    '& > p, & > :is(blockquote, ol, ul, dl, table, details) p': {
+      marginBottom: rem(24)
+    },
+    '& > ul, & > ol, & > table': block(24, 24)
+  },
+  '& > :first-child': { marginTop: '0' },
+  '& > :last-child': { marginBottom: '0' }
+}
+
 const sakuraPlugin = plugin(
-  ({ addBase }) => {
+  ({ addBase, addComponents }) => {
     addBase({
       '@font-face': {
         fontFamily: 'Material Symbols Outlined',
@@ -10,6 +50,7 @@ const sakuraPlugin = plugin(
         fontStyle: 'normal'
       }
     })
+    addComponents({ '.sakura-markdown': markdownSpacing })
   },
   {
     theme: {

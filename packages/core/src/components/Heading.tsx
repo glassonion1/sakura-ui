@@ -5,43 +5,33 @@ import { cx } from '@sakura-ui/helper'
  * The classes each heading level carries. Exported so that anything rendering
  * headings without React — @sakura-ui/markdown builds HTML strings — reads the
  * same values instead of keeping a copy that drifts.
+ *
+ * No space around the heading; whatever places it decides that.
  */
 export const headingStyle = {
   h1: `
     text-h-lg-m
     sm:text-h-lg
-    pt-[2rem]
-    sm:pt-[6.5rem]
   `,
   h2: `
     text-h-med-m
     sm:text-h-med
-    pt-[4rem]
-    sm:pt-[4.5rem]
   `,
   h3: `
     text-h-sm-m
     sm:text-h-sm
-    pt-[4rem]
-    sm:pt-[4.5rem]
   `,
   h4: `
     text-h-xs-m
     sm:text-h-xs
-    pt-[3.5rem]
-    sm:pt-[4.5rem]
   `,
   h5: `
     text-h-xxs-m
     sm:text-h-xxs
-    pt-[3rem]
-    sm:pt-[4rem]
   `,
   h6: `
     text-h-xxs-m
     sm:text-h-xxs
-    pt-[2.5rem]
-    sm:pt-[3.5rem]
   `
 } as const
 
