@@ -76,7 +76,7 @@ export const Markdown = ({
         <nav className="rounded-3xl p-10 bg-yellow-50">
           {/*
             The label on a box, not a heading in the document, so it does not
-            use core's H2 and its heading size and spacing.
+            use core's H2 and its heading size.
           */}
           <h2 className="mb-4 font-bold text-h-xs-m sm:text-h-xs">
             {tocTitle}
@@ -87,13 +87,13 @@ export const Markdown = ({
         </nav>
       )}
       {/*
-        The document's blocks are children of this element, not of the wrapper,
-        so the space between them is set here.
+        The space between the document's blocks comes from .sakura-markdown in
+        @sakura-ui/tailwind-theme-plugin.
 
         The markup is sanitised in src/sanitize.ts before it gets here.
       */}
       <div
-        className="flex flex-col gap-8"
+        className="sakura-markdown"
         dangerouslySetInnerHTML={{ __html: html }}
       />
     </div>

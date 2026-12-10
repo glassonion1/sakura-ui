@@ -25,6 +25,13 @@ and the markup appears once the page is live.
 
 With Next.js, load it through `next/dynamic` with `ssr: false`.
 
+## Spacing
+
+The space between the blocks of a document comes from the `.sakura-markdown`
+class in `@sakura-ui/tailwind-theme-plugin`, so load that plugin as well. The
+values follow the prose styles of the Digital Agency Design System's example
+components.
+
 ## Usage
 When using libraries such as Gatsby or Next.js, please use them in combination with React Suspense.
 ```ts
