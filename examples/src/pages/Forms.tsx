@@ -504,7 +504,7 @@ const Forms = () => {
             </LabelControl>
           </div>
           <div>
-            <H2>Disabled forms</H2>
+            <H2 className="mb-6">Disabled forms</H2>
             <div>
               <fieldset disabled>
                 <div className="flex flex-col gap-8">
