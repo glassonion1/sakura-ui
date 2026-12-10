@@ -1,6 +1,7 @@
 import React, { type ComponentPropsWithRef } from 'react'
 import { cx } from '@sakura-ui/helper'
 import { ControllerContext } from './context'
+import { helperTextStyle } from './inputStyle'
 
 export namespace LabelControl {
   export interface Props extends ComponentPropsWithRef<'label'> {
@@ -33,10 +34,6 @@ export const LabelControl = (props: LabelControl.Props) => {
     isRequired: isRequired ?? false
   }
 
-  const styleHelp = `
-    text-label text-solid-gray-700
-  `
-
   const styleError = `
     text-label text-red-800
   `
@@ -55,7 +52,7 @@ export const LabelControl = (props: LabelControl.Props) => {
           )}
         </label>
         {helperText && (
-          <p id={context.helperTextId} className={styleHelp}>
+          <p id={context.helperTextId} className={helperTextStyle}>
             {helperText}
           </p>
         )}

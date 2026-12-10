@@ -69,6 +69,25 @@ describe('FieldsetControl', () => {
     expect(input).toHaveAttribute('aria-invalid', 'false')
   })
 
+  it('should put the helper text between the label and the options', async () => {
+    render(
+      <FieldsetControl labelText="test" helperText="helper">
+        <Input />
+      </FieldsetControl>
+    )
+
+    const label = screen.getByText('test')
+    const helper = screen.getByText('helper')
+    const input = screen.getByRole('textbox')
+
+    expect(
+      label.compareDocumentPosition(helper) & Node.DOCUMENT_POSITION_FOLLOWING
+    ).toBeTruthy()
+    expect(
+      helper.compareDocumentPosition(input) & Node.DOCUMENT_POSITION_FOLLOWING
+    ).toBeTruthy()
+  })
+
   it('should display an asterisk only when isRequired prop is true', async () => {
     render(<FieldsetControl labelText="test" />)
 

@@ -80,3 +80,6 @@ export const iconStyles: { [key in InputSize]: string } = {
   md: 'w-[18px] h-[18px] mr-1.5',
   sm: 'w-[18px] h-[18px] mr-1'
 }
+
+// for the helper text of LabelControl and FieldsetControl
+export const helperTextStyle = 'text-label leading-1-7 text-solid-gray-600'
