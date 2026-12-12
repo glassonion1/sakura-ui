@@ -7,6 +7,9 @@ import { cx } from '@sakura-ui/helper'
  * same values instead of keeping a copy that drifts.
  *
  * No space around the heading; whatever places it decides that.
+ *
+ * h3 to h6 are the sizes of the prose styles of the Digital Agency Design
+ * System's example components (.storybook/prose.css).
  */
 export const headingStyle = {
   h1: `
@@ -18,20 +21,19 @@ export const headingStyle = {
     sm:text-h-med
   `,
   h3: `
-    text-h-sm-m
-    sm:text-h-sm
-  `,
-  h4: `
     text-h-xs-m
     sm:text-h-xs
   `,
-  h5: `
+  h4: `
     text-h-xxs-m
     sm:text-h-xxs
   `,
-  h6: `
+  h5: `
     text-h-xxs-m
-    sm:text-h-xxs
+  `,
+  h6: `
+    text-base
+    font-bold
   `
 } as const
 

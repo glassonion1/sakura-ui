@@ -16,10 +16,10 @@ exports[`Markdown > directives > should render cell 1`] = `
 `;
 
 exports[`Markdown > directives > should render faq 1`] = `
-"<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><dl class="flex flex-col gap-8" data-styled="faq"><dt class="flex flex-row gap-8 mt-8 text-h-med-m sm:text-h-med" data-styled="faq-q"><span aria-hidden="true">Q</span><span>質問は？</span></dt>
-<dd class="flex flex-row items-start gap-8" data-styled="faq-a"><span class="text-h-med-m sm:text-h-med !leading-none" aria-hidden="true">A</span><span>回答です。</span></dd>
-<dt class="flex flex-row gap-8 mt-8 text-h-med-m sm:text-h-med" data-styled="faq-q"><span aria-hidden="true">Q</span><span>二つ目の質問は？</span></dt>
-<dd class="flex flex-row items-start gap-8" data-styled="faq-a"><span class="text-h-med-m sm:text-h-med !leading-none" aria-hidden="true">A</span><span>二つ目の回答。</span></dd>
+"<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><dl class="flex flex-col gap-3" data-styled="faq"><dt class="flex flex-row gap-3 mt-5 *:first:w-[1em] *:first:shrink-0 text-h-xs-m sm:text-h-xs" data-styled="faq-q"><span aria-hidden="true">Q</span><span>質問は？</span></dt>
+<dd class="flex flex-row items-start gap-3 *:first:w-[1em] *:first:shrink-0" data-styled="faq-a"><span class="text-h-xs-m sm:text-h-xs !leading-none" aria-hidden="true">A</span><span>回答です。</span></dd>
+<dt class="flex flex-row gap-3 mt-5 *:first:w-[1em] *:first:shrink-0 text-h-xs-m sm:text-h-xs" data-styled="faq-q"><span aria-hidden="true">Q</span><span>二つ目の質問は？</span></dt>
+<dd class="flex flex-row items-start gap-3 *:first:w-[1em] *:first:shrink-0" data-styled="faq-a"><span class="text-h-xs-m sm:text-h-xs !leading-none" aria-hidden="true">A</span><span>二つ目の回答。</span></dd>
 </dl>
 </div></div>"
 `;
@@ -78,7 +78,7 @@ exports[`Markdown > directives > should render youtube 1`] = `
 
 exports[`Markdown > heading shift > should move the headings down by the given amount 1`] = `
 "<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><h2 id="見出し1" class="text-h-med-m sm:text-h-med">見出し1</h2>
-<h3 id="見出し2" class="text-h-sm-m sm:text-h-sm">見出し2</h3>
+<h3 id="見出し2" class="text-h-xs-m sm:text-h-xs">見出し2</h3>
 </div></div>"
 `;
 
@@ -178,8 +178,8 @@ exports[`Markdown > plain markdown > should render gfmTable 1`] = `
 exports[`Markdown > plain markdown > should render headings 1`] = `
 "<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><h1 id="見出し1" class="text-h-lg-m sm:text-h-lg">見出し1</h1>
 <h2 id="見出し-2" class="text-h-med-m sm:text-h-med">見出し 2</h2>
-<h3 id="見出し3" class="text-h-sm-m sm:text-h-sm">見出し・3</h3>
-<h4 id="はじめに概要" class="text-h-xs-m sm:text-h-xs">はじめに（概要）</h4>
+<h3 id="見出し3" class="text-h-xs-m sm:text-h-xs">見出し・3</h3>
+<h4 id="はじめに概要" class="text-h-xxs-m sm:text-h-xxs">はじめに（概要）</h4>
 </div></div>"
 `;
 
@@ -389,7 +389,7 @@ exports[`Markdown > table of contents > should render the table of contents when
   [overflow-wrap:anywhere]
 " href="#章2">章2</a></li></ul></nav><div class="sakura-markdown"><h1 id="章1" class="text-h-lg-m sm:text-h-lg">章1</h1>
 <h2 id="節1" class="text-h-med-m sm:text-h-med">節1</h2>
-<h3 id="項1" class="text-h-sm-m sm:text-h-sm">項1</h3>
+<h3 id="項1" class="text-h-xs-m sm:text-h-xs">項1</h3>
 <h2 id="節2" class="text-h-med-m sm:text-h-med">節2</h2>
 <h1 id="章2" class="text-h-lg-m sm:text-h-lg">章2</h1>
 </div></div>"
