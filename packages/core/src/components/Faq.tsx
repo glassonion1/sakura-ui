@@ -1,30 +1,42 @@
 import React from 'react'
 import { cx } from '@sakura-ui/helper'
+import { headingStyle } from './Heading.tsx'
 
-/** The size of the Q and A markers, matching a medium heading. */
-export const faqMarkerStyle = `
-  text-h-med-m
-  sm:text-h-med
-`
+/**
+ * The size of the question and of the Q and A markers: an h3, since the list
+ * sits under an h2.
+ *
+ * Size only. @sakura-ui/markdown puts it on the whole <dt>, so a width here
+ * would squeeze the question.
+ */
+export const faqMarkerStyle = headingStyle.h3
 
+// An answer sits closer to its own question than to the next one: 12px against
+// the 32px that the gap and the question's margin add up to.
 export const faqStyle = `
   flex
   flex-col
-  gap-8
+  gap-3
 `
 
+// The first child is the marker. Q is a wider letter than A, so both get the
+// same width to start the question and the answer on one line.
 export const questionStyle = `
   flex
   flex-row
-  gap-8
-  mt-8
+  gap-3
+  mt-5
+  *:first:w-[1em]
+  *:first:shrink-0
 `
 
 export const answerStyle = `
   flex
   flex-row
   items-start
-  gap-8
+  gap-3
+  *:first:w-[1em]
+  *:first:shrink-0
 `
 
 export namespace Faq {

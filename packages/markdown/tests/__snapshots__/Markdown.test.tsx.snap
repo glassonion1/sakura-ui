@@ -16,10 +16,10 @@ exports[`Markdown > directives > should render cell 1`] = `
 `;
 
 exports[`Markdown > directives > should render faq 1`] = `
-"<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><dl class="flex flex-col gap-8" data-styled="faq"><dt class="flex flex-row gap-8 mt-8 text-h-med-m sm:text-h-med" data-styled="faq-q"><span aria-hidden="true">Q</span><span>質問は？</span></dt>
-<dd class="flex flex-row items-start gap-8" data-styled="faq-a"><span class="text-h-med-m sm:text-h-med !leading-none" aria-hidden="true">A</span><span>回答です。</span></dd>
-<dt class="flex flex-row gap-8 mt-8 text-h-med-m sm:text-h-med" data-styled="faq-q"><span aria-hidden="true">Q</span><span>二つ目の質問は？</span></dt>
-<dd class="flex flex-row items-start gap-8" data-styled="faq-a"><span class="text-h-med-m sm:text-h-med !leading-none" aria-hidden="true">A</span><span>二つ目の回答。</span></dd>
+"<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><dl class="flex flex-col gap-3" data-styled="faq"><dt class="flex flex-row gap-3 mt-5 *:first:w-[1em] *:first:shrink-0 text-h-xs-m sm:text-h-xs" data-styled="faq-q"><span aria-hidden="true">Q</span><span>質問は？</span></dt>
+<dd class="flex flex-row items-start gap-3 *:first:w-[1em] *:first:shrink-0" data-styled="faq-a"><span class="text-h-xs-m sm:text-h-xs !leading-none" aria-hidden="true">A</span><span>回答です。</span></dd>
+<dt class="flex flex-row gap-3 mt-5 *:first:w-[1em] *:first:shrink-0 text-h-xs-m sm:text-h-xs" data-styled="faq-q"><span aria-hidden="true">Q</span><span>二つ目の質問は？</span></dt>
+<dd class="flex flex-row items-start gap-3 *:first:w-[1em] *:first:shrink-0" data-styled="faq-a"><span class="text-h-xs-m sm:text-h-xs !leading-none" aria-hidden="true">A</span><span>二つ目の回答。</span></dd>
 </dl>
 </div></div>"
 `;

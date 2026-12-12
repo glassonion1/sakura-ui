@@ -35,6 +35,24 @@ describe('Faq', () => {
     expect(marker).toHaveAttribute('aria-hidden', 'true')
   })
 
+  it('should give the Q and A markers the same width', async () => {
+    render(
+      <Faq>
+        <Question data-testid="question">Question-1</Question>
+        <Answer data-testid="answer">Answer-1</Answer>
+      </Faq>
+    )
+
+    const question = screen.getByTestId('question')
+    const answer = screen.getByTestId('answer')
+
+    // 1em is the same width only where the two letters are the same size.
+    expect(question).toHaveClass('*:first:w-[1em]', '*:first:shrink-0')
+    expect(answer).toHaveClass('*:first:w-[1em]', '*:first:shrink-0')
+    expect(question).toHaveClass('text-h-xs-m', 'sm:text-h-xs')
+    expect(answer.firstElementChild).toHaveClass('text-h-xs-m', 'sm:text-h-xs')
+  })
+
   it('should render a plain definition list', async () => {
     const { container } = render(
       <Faq>
