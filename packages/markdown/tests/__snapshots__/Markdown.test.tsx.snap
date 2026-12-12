@@ -78,7 +78,7 @@ exports[`Markdown > directives > should render youtube 1`] = `
 
 exports[`Markdown > heading shift > should move the headings down by the given amount 1`] = `
 "<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><h2 id="見出し1" class="text-h-med-m sm:text-h-med">見出し1</h2>
-<h3 id="見出し2" class="text-h-sm-m sm:text-h-sm">見出し2</h3>
+<h3 id="見出し2" class="text-h-xs-m sm:text-h-xs">見出し2</h3>
 </div></div>"
 `;
 
@@ -178,8 +178,8 @@ exports[`Markdown > plain markdown > should render gfmTable 1`] = `
 exports[`Markdown > plain markdown > should render headings 1`] = `
 "<div class="py-8 flex flex-col gap-8"><div class="sakura-markdown"><h1 id="見出し1" class="text-h-lg-m sm:text-h-lg">見出し1</h1>
 <h2 id="見出し-2" class="text-h-med-m sm:text-h-med">見出し 2</h2>
-<h3 id="見出し3" class="text-h-sm-m sm:text-h-sm">見出し・3</h3>
-<h4 id="はじめに概要" class="text-h-xs-m sm:text-h-xs">はじめに（概要）</h4>
+<h3 id="見出し3" class="text-h-xs-m sm:text-h-xs">見出し・3</h3>
+<h4 id="はじめに概要" class="text-h-xxs-m sm:text-h-xxs">はじめに（概要）</h4>
 </div></div>"
 `;
 
@@ -389,7 +389,7 @@ exports[`Markdown > table of contents > should render the table of contents when
   [overflow-wrap:anywhere]
 " href="#章2">章2</a></li></ul></nav><div class="sakura-markdown"><h1 id="章1" class="text-h-lg-m sm:text-h-lg">章1</h1>
 <h2 id="節1" class="text-h-med-m sm:text-h-med">節1</h2>
-<h3 id="項1" class="text-h-sm-m sm:text-h-sm">項1</h3>
+<h3 id="項1" class="text-h-xs-m sm:text-h-xs">項1</h3>
 <h2 id="節2" class="text-h-med-m sm:text-h-med">節2</h2>
 <h1 id="章2" class="text-h-lg-m sm:text-h-lg">章2</h1>
 </div></div>"

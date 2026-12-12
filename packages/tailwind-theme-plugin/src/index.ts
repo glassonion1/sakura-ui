@@ -100,7 +100,7 @@ const sakuraPlugin = plugin(
               letterSpacing: '0.02em'
             }
           ],
-          // h3
+          // No heading in core uses h-sm. Kept for anyone who does.
           'h-sm': [
             tokens.FontSize[28].$value,
             {
@@ -109,7 +109,6 @@ const sakuraPlugin = plugin(
               letterSpacing: '0.02em'
             }
           ],
-          // h3 Mobile
           'h-sm-m': [
             tokens.FontSize[24].$value,
             {
@@ -118,7 +117,7 @@ const sakuraPlugin = plugin(
               letterSpacing: '0.02em'
             }
           ],
-          // h4
+          // h3
           'h-xs': [
             tokens.FontSize[24].$value,
             {
@@ -127,7 +126,7 @@ const sakuraPlugin = plugin(
               letterSpacing: '0.02em'
             }
           ],
-          // h4 Mobile
+          // h3 Mobile
           'h-xs-m': [
             tokens.FontSize[22].$value,
             {
@@ -136,7 +135,7 @@ const sakuraPlugin = plugin(
               letterSpacing: '0.02em'
             }
           ],
-          // h5 h6
+          // h4
           'h-xxs': [
             tokens.FontSize[20].$value,
             {
@@ -145,7 +144,7 @@ const sakuraPlugin = plugin(
               letterSpacing: '0.02em'
             }
           ],
-          // h5 h6 Mobile
+          // h4 Mobile, h5
           'h-xxs-m': [
             tokens.FontSize[18].$value,
             {
